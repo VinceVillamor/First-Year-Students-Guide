@@ -1,6 +1,5 @@
 
-/* CSU Main Campus Directory - Black and Gold Theme */
-
+/* Incoming First Year IT Student Starter Guide - Black and Gold Theme */
 
 :root {
   --black: #050505;
@@ -416,64 +415,6 @@ h3 {
   filter: brightness(1.1);
 }
 
-/* Colleges */
-
-.college-list {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-  border-radius: var(--radius);
-  overflow: hidden;
-  border: 1px solid var(--line);
-}
-
-.college-list li {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: .25rem 1rem;
-  padding: .9rem 1.25rem;
-  background: var(--panel);
-}
-
-.college-list li:nth-child(even) {
-  background: #101010;
-}
-
-.college-list li + li {
-  border-top: 1px solid var(--line);
-}
-
-.acr {
-  flex: 0 0 5.5rem;
-  font-weight: 800;
-  color: #000;
-  text-align: center;
-  background: var(--gold-grad);
-  border-radius: 8px;
-  padding: .15rem .5rem;
-}
-
-.cname {
-  flex: 1 1 14rem;
-  font-weight: 600;
-}
-
-.bldg {
-  color: var(--gold-light);
-}
-
-/* About */
-
-.about-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 2rem;
-}
-
-.about-grid > div {
-  flex: 1 1 20rem;
-}
 
 .check-list {
   list-style: none;
@@ -495,10 +436,6 @@ h3 {
   font-weight: 800;
 }
 
-.small {
-  color: var(--muted);
-  font-size: .95rem;
-}
 
 /* Footer */
 
@@ -590,11 +527,6 @@ h3 {
 
   .section {
     padding: 2.5rem 0;
-  }
-
-  .acr {
-    flex-basis: 100%;
-    width: fit-content;
   }
 
   .btn {
